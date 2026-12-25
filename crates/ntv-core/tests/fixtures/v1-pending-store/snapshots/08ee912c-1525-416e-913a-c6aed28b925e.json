@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "08ee912c-1525-416e-913a-c6aed28b925e",
+  "sequence": 1,
+  "manifest": "2c6764b5565b089fe1cf849797b58175e05a699a2097f3d2af126a977b47fbba",
+  "parent": null,
+  "actor": "user",
+  "intent": "automatic starting state",
+  "created_at": "2026-09-04T23:17:56.306Z"
+}

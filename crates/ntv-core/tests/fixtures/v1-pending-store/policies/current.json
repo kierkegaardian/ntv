@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "principals": {
+    "user": {
+      "name": "user",
+      "kind": "human"
+    }
+  },
+  "rules": []
+}

@@ -1,0 +1,26 @@
+{
+  "checksum": "f051612d3130e8b6bccca7c447e86d8e2c1bb9707b0b2f824a792fa5cd90aff2",
+  "payload": {
+    "format": 1,
+    "base_transaction_version": 1,
+    "resulting_state": {
+      "format": 1,
+      "transaction_version": 2,
+      "head_version": 2,
+      "head": "39371c4a-688a-4e65-9fc4-07c4740dcfc9",
+      "next_operation": 3
+    },
+    "required_files": [
+      "objects/fe/7c7e6bc8b798161c1c8aa3c37f7d65faced28e4b711f9c7183a14949d6108c",
+      "manifests/70737f732225376e2a01a31b4cc0cc3c3b512756668fcb4bd4fe98048b0a2a0b.json",
+      "snapshots/39371c4a-688a-4e65-9fc4-07c4740dcfc9.json",
+      "operations/00000000000000000002.json"
+    ],
+    "updates": [
+      {
+        "relative_path": "views/4e75c40c-664c-4529-b423-c4a5f9c7e914.json",
+        "bytes_base64": "ewogICJmb3JtYXQiOiAxLAogICJpZCI6ICI0ZTc1YzQwYy02NjRjLTQ1MjktYjQyMy1jNGE1ZjljN2U5MTQiLAogICJwcm9qZWN0X2lkIjogIjExOWRkYWJhLWQ5OTUtNGUwZS1iOTRiLTU2YmQ5ZWY4MDQzMiIsCiAgImtpbmQiOiAib3duZXIiLAogICJwcmluY2lwYWwiOiAidXNlciIsCiAgInJvb3QiOiAiL3RtcC9udHYtbGVnYWN5LXdpcmUtZml4dHVyZS1feGNrMTdvby9wcm9qZWN0IiwKICAid29ya19uYW1lIjogbnVsbCwKICAidmVyc2lvbiI6IDIKfQ=="
+      }
+    ]
+  }
+}

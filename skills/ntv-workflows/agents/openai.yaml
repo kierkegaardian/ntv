@@ -1,0 +1,4 @@
+interface:
+  display_name: "NTV Workflows"
+  short_description: "Map coding tasks to safe NTV commands and recovery"
+  default_prompt: "Use $ntv-workflows to inspect my assigned work, save progress, and handle the next NTV action."

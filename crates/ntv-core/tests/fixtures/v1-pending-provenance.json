@@ -1,0 +1,9 @@
+{
+  "producer": "pre-change NTV v0 source with only exit(85) immediately after journal installation",
+  "producer_sha256": "016071774df1774be8ddd14ab7aa92f0e084c60f96b48cce50d8cb890675dd69",
+  "original_binary_sha256": "90b919637b3903adc2b997bd2d3c004122a0031bb6d7ffdece8db7f948d44f38",
+  "journal_sha256": "b54cd958220c67e0ddb7373cd663abd487f4dd59ee94b0487c550fc0e3f1515e",
+  "source_snapshot": "/tmp/ntv-implementation-20260904/crates-v0",
+  "expected_note": "legacy saved before interruption\n",
+  "store_format": 1
+}

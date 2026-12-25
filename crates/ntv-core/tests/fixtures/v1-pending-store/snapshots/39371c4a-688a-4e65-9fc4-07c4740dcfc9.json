@@ -1,0 +1,10 @@
+{
+  "format": 1,
+  "id": "39371c4a-688a-4e65-9fc4-07c4740dcfc9",
+  "sequence": 2,
+  "manifest": "70737f732225376e2a01a31b4cc0cc3c3b512756668fcb4bd4fe98048b0a2a0b",
+  "parent": "08ee912c-1525-416e-913a-c6aed28b925e",
+  "actor": "user",
+  "intent": "legacy interrupted save",
+  "created_at": "2026-09-04T23:17:56.311Z"
+}

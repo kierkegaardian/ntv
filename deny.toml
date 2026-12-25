@@ -1,0 +1,14 @@
+# Approved easy-setup contract: permissive application/installer dependency terms.
+# System runtimes and development tooling have a separate documented review.
+[graph]
+targets = ["x86_64-unknown-linux-gnu"]
+
+[licenses]
+allow = [
+    "MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "Zlib",
+    "Unicode-3.0", "MIT-0", "0BSD", "Unlicense", "Apache-2.0 WITH LLVM-exception",
+]
+include-dev = true
+include-build = true
+confidence-threshold = 0.95
+unused-allowed-license = "allow"

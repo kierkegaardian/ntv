@@ -1,0 +1,29 @@
+[workspace]
+members = ["crates/ntv-core", "crates/ntv-cli", "crates/ntv-setup"]
+resolver = "2"
+
+[workspace.package]
+version = "0.11.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.90"
+
+[workspace.dependencies]
+diffy = "=0.5.1"
+base64 = "0.22"
+blake3 = "1.8"
+chrono = { version = "0.4", default-features = false, features = ["clock", "serde"] }
+clap = { version = "4.5", features = ["derive"] }
+fs2 = "0.4"
+sha2 = "0.11"
+libc = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "2.0"
+unicode-normalization = "0.1"
+uuid = { version = "1.18", features = ["v4", "serde"] }
+walkdir = "2.5"
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "sequence": 1,
+  "actor": "user",
+  "action": "start",
+  "intent": "protect this directory",
+  "time": "2026-09-04T23:17:56.306Z",
+  "affected_paths": [
+    "note.txt"
+  ],
+  "base_state": null,
+  "resulting_state": "08ee912c-1525-416e-913a-c6aed28b925e"
+}

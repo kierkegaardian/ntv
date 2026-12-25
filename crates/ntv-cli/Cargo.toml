@@ -1,0 +1,22 @@
+[package]
+name = "ntv-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "ntv"
+path = "src/main.rs"
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+base64.workspace = true
+clap.workspace = true
+ntv-core = { path = "../ntv-core" }
+uuid.workspace = true
+
+[build-dependencies]
+sha2.workspace = true
+blake3.workspace = true
